@@ -1,0 +1,8 @@
+# An example robots.txt, like the ones that real stores publish
+User-agent: *
+Disallow: /checkout/
+Disallow: /account/
+Crawl-delay: 2
+
+User-agent: BadBot
+Disallow: /

@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local settings and data
+.env
+prices.db
+
+# Run logs and the lock file
+tracker.log*
+tracker.lock
